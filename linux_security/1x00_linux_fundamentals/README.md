@@ -1,6 +1,14 @@
-# 0. Who Dis?
-
-Automate file transfer and execution using SSH and SCP.
+# 1. The Needle in the Haystack
 
 ## Description
-This task demonstrates creating a Bash script locally, transferring it to a remote server, executing it over SSH, and retrieving a flag using SCP.
+This task uses the Linux find command to locate a file based on multiple criteria.
+
+## Requirements
+- Search for regular files.
+- Find files modified within the last 7 days.
+- Find files larger than 1 MB.
+- Exclude files with the .gz extension.
+- Suppress permission error messages.
+
+## Usage
+./1-find_complex.sh /var/log
