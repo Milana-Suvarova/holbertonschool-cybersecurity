@@ -1,5 +1,4 @@
 #!/bin/bash
-
 mkdir -p "$1"
 chgrp "$2" "$1"
 chmod 2770 "$1"
@@ -14,5 +13,5 @@ cat > /etc/logrotate.d/app <<'EOF'
 }
 EOF
 
-chown root:root /etc/logrotate.d/app
+chown root:"$2" /etc/logrotate.d/app
 chmod 644 /etc/logrotate.d/app
