@@ -13,5 +13,5 @@ cat > /etc/logrotate.d/app <<'EOF'
 }
 EOF
 
-chown root:"$2" /etc/logrotate.d/app
+chown root:$2 /etc/logrotate.d/app
 chmod 644 /etc/logrotate.d/app
